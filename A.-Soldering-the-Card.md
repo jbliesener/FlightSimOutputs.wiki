@@ -1,4 +1,4 @@
-![Image of card](images/Sim+boardMulti.png)
+![Image of card](images/SimboardMulti.png)
 
 1) Solder 12 IC sockets in place
 2) Next install 11 capacitors and solder
