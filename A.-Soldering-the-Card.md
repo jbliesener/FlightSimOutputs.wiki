@@ -1,6 +1,6 @@
 0. [**Optional**] Decide about your [output configuration](03.-Connecting-Consumers.md). If you don't use some of the ULN2803 chips because you'll connect your small power loads directly to the shift registers, close all eight solder bridges where you will **not** put a ULN2803 driver chip.
 
-![Solder bridges](images/kicad_2018-05-01_22-53-10.png)
+![Solder bridges](images/kicad_2018-05-01_19-38-24.png)
 ![Solder bridges in place](images/kicad_2018-05-01_19-39-53.png)
 
 1. Solder 12 IC sockets (except where you closed the solder bridges) in place. **Do not yet solder the Teensy socket**
